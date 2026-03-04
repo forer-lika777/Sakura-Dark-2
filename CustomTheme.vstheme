@@ -2141,7 +2141,7 @@
         <Background Type="CT_RAW" Source="FF341A30" />
       </Color>
       <Color Name="ComboBoxMouseOverBackgroundBegin">
-        <Background Type="CT_RAW" Source="FF5D3957" />
+        <Background Type="CT_RAW" Source="FF341A30" />
       </Color>
       <Color Name="ComboBoxMouseOverBackgroundEnd">
         <Background Type="CT_RAW" Source="FF341A30" />
